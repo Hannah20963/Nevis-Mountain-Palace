@@ -1,0 +1,538 @@
+
+/* ALLGEMEIN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7f2;
+    color: #403d35;
+}
+
+
+/* NAVIGATION */
+
+header {
+    background-color: #fffefa;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #75634b;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514b40;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a58b67;
+}
+
+.nav-button {
+    background-color: #927c5e;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+}
+
+
+/* STARTSEITE */
+
+.hero {
+    height: 620px;
+    background-color: #d9d3c7;
+
+    /* HIER TITELBILD EINSETZEN */
+    background-image: url("bilder/titelbild.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.hero-text {
+    background-color: rgba(255,255,255,0.78);
+    padding: 45px;
+    max-width: 520px;
+}
+
+.hero-text p {
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    color: #75634b;
+    margin: 20px 0;
+}
+
+.hero h3 {
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background-color: #927c5e;
+    color: white;
+    padding: 15px 27px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.button:hover,
+.nav-button:hover {
+    background-color: #75634b;
+}
+
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    padding: 100px 20%;
+}
+
+.small-title {
+    color: #a58b67;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #75634b;
+    margin-bottom: 25px;
+}
+
+.intro p:last-child {
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+
+/* SEKTIONEN */
+
+.section {
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.section:nth-of-type(even) {
+    background-color: #f0ede5;
+}
+
+
+/* KARTEN */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.card {
+    background-color: #fffefa;
+    text-align: left;
+    padding-bottom: 25px;
+}
+
+.card h3 {
+    color: #75634b;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 22px 20px 12px;
+}
+
+.card p {
+    line-height: 1.7;
+    margin: 0 20px 18px;
+    font-size: 14px;
+}
+
+.card a {
+    color: #927c5e;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+/* BILDERPLÄTZE */
+
+.image-placeholder {
+    height: 260px;
+    background-color: #ded8cc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #82745f;
+    font-size: 15px;
+}
+
+
+/* BUCHUNG */
+
+.booking {
+    padding: 90px 8%;
+    background-color: #e9e4da;
+    text-align: center;
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 40px 0 20px;
+    text-align: left;
+}
+
+.booking-grid label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.booking-grid input,
+.booking-grid select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d3c9b8;
+    background-color: #fffefa;
+    color: #403d35;
+}
+
+.booking-note {
+    font-size: 12px;
+    margin-top: 20px;
+    color: #777064;
+}
+
+
+/* RESTAURANT */
+
+.feature {
+    min-height: 480px;
+    background-color: #ddd6c8;
+
+    /* HIER RESTAURANTBILD EINSETZEN */
+    background-image: url("bilder/restaurant.jpg");
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 60px 10%;
+}
+
+.feature-text {
+    background-color: rgba(255,254,250,0.9);
+    padding: 45px;
+    max-width: 470px;
+    line-height: 1.8;
+}
+
+
+/* KONTAKT */
+
+.contact {
+    background-color: #e9e4da;
+    padding: 90px 20px;
+    text-align: center;
+    line-height: 2;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #655a49;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    line-height: 2;
+}
+
+footer h3 {
+    letter-spacing: 4px;
+}
+
+
+/* HANDY / TABLET */
+
+@media (max-width: 850px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .booking-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .intro {
+        padding: 70px 10%;
+    }
+}
+
+@media (max-width: 550px) {
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        height: 500px;
+        padding: 20px;
+    }
+
+    .hero-text {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .feature {
+        padding: 30px 20px;
+    }
+}
+.zentrieren {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    line-height: 30px;
+}
+.titel-farben {
+    color:#75634b;
+    font-size: 48px;
+}
+.weiter-unten {
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+.schriftart {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.spezielle-schrifart {
+    font-family: Georgia, Times, sans-serif;
+}
+ .flex_container{
+            display: flex;
+}       
+.flex_container div{
+    width: 33%;
+}
+.flex_containerC{
+    display: flex;
+    flex-flow: column;
+    gap: 1cm;
+}
+.flex_containerC div{
+    width: 80%;
+    padding: 2%;
+    place-items: center;
+}
+.untertitel {
+    color:#75634b;
+}
+.zentrieren2 {
+    text-align: center;
+    margin:auto
+}
+
+
+/* Einleitung */
+
+.aktivitaeten-einleitung {
+    text-align: center;
+    max-width: 850px;
+    margin: 100px auto 130px auto;
+    padding: 0 25px;
+}
+
+.aktivitaeten-einleitung h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    color: #594535;
+    margin-bottom: 30px;
+}
+
+.aktivitaeten-einleitung p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #65594e;
+}
+
+
+/* Sport und Fitness */
+
+.aktivitaeten-bereich {
+    background-color: #eee8df;
+    padding: 75px 6%;
+    text-align: center;
+}
+
+.aktivitaeten-bereich h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    color: #594535;
+    margin-bottom: 15px;
+}
+
+.bereich-text {
+    color: #75685c;
+    font-size: 17px;
+    margin-bottom: 55px;
+}
+
+
+/* Bildkarten */
+
+.aktivitaeten-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.aktivitaeten-card {
+    background-color: #faf8f4;
+    width: 33.33%;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(60, 45, 30, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.aktivitaeten-card:hover {
+    transform: translateY(-8px);
+}
+
+.aktivitaeten-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-inhalt {
+    padding: 25px;
+}
+
+.card-inhalt h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    color: #594535;
+    margin-bottom: 15px;
+}
+
+.card-inhalt p {
+    color: #75685c;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* Anpassung für kleinere Bildschirme */
+
+@media (max-width: 800px) {
+
+    .aktivitaeten-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .aktivitaeten-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .aktivitaeten-einleitung h1 {
+        font-size: 38px;
+    }
+
+    .aktivitaeten-bereich {
+        padding: 50px 20px;
+    }
+
+}
