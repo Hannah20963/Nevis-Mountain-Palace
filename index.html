@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nevis Mountain Palace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">NEVIS <span>MOUNTAIN PALACE</span></div>
+
+    <nav>
+        <a href="#start">Startseite</a>
+        <a href="#zimmer">Zimmer</a>
+        <a href="#wellness">Wellness</a>
+        <a href="#hotel">Hotel</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="aktivitäten.html">Aktivitäten</a>
+    </nav>
+
+    <a href="#buchen" class="nav-button">Jetzt buchen</a>
+</header>
+
+
+<!-- STARTSEITE -->
+<section class="hero" id="start">
+
+    <!-- HIER DAS GROSSE TITELBILD EINFÜGEN -->
+
+    <div class="hero-text">
+        <img src="Generiertes Bild 1 (4).png" width="300">
+        <p>ANKOMMEN. DURCHATMEN. GENIESSEN.</p>
+        <h1>Nevis Mountain<br>Palace</h1>
+        <h3>Dein Rückzugsort in den Bergen.</h3>
+        <a href="#buchen" class="button">Aufenthalt buchen</a>
+    </div>
+
+</section>
+
+
+<!-- WILLKOMMEN -->
+<section class="intro">
+    <p class="small-title">WILLKOMMEN IM NEVIS MOUNTAIN PALACE</p>
+    <h2>Ein Ort zum Wohlfühlen</h2>
+
+    <p>
+        Erlebe unvergessliche Momente inmitten der Natur.
+        Unser Hotel verbindet modernes Design mit natürlichen
+        Materialien, gemütlicher Atmosphäre und viel Licht.
+        Hier kannst du entspannen, geniessen und neue Energie tanken.
+    </p>
+</section>
+
+
+<!-- ZIMMER -->
+<section class="section" id="zimmer">
+
+    <p class="small-title">UNSERE UNTERKÜNFTE</p>
+    <h2>Dein Zimmer. Dein Rückzugsort.</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <!-- BILD ZIMMER 1 -->
+            <img src="Bild (14).png" width="350">
+            <h3>Mountain Comfort</h3>
+            <p>Gemütlichkeit und natürliche Materialien für einen entspannten Aufenthalt.</p>
+            <a href="#buchen">Mehr erfahren →</a>
+        </div>
+
+        <div class="card">
+            <!-- BILD ZIMMER 2 -->
+            <img src="Generiertes Bild 1 (1).png" width="350">
+            <h3>Mountain Delux</h3>
+            <p>Platz für die ganze Familie mit stilvollem Design.</p>
+            <a href="#buchen">Mehr erfahren →</a>
+        </div>        
+        <div class="card">
+
+            <!-- BILD ZIMMER 3 -->
+            <img src="Bild (15).png" width="350">
+            <h3>Mountain Retreat</h3>
+            <p>Viel Raum zum Entspannen und ein exklusives Wohnerlebnis.</p>
+            <a href="#buchen">Mehr erfahren →</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- BUCHUNG -->
+<section class="booking" id="buchen">
+
+    <p class="small-title">DEINE AUSZEIT BEGINNT HIER</p>
+    <h2>Jetzt Aufenthalt buchen</h2>
+
+    <form action="#" method="get">
+
+        <div class="booking-grid">
+
+            <div>
+                <label for="anreise">Anreise</label>
+                <input type="date" id="anreise" name="anreise" required>
+            </div>
+
+            <div>
+                <label for="abreise">Abreise</label>
+                <input type="date" id="abreise" name="abreise" required>
+            </div>
+
+            <div>
+                <label for="personen">Personen</label>
+                <select id="personen" name="personen">
+                    <option>1 Person</option>
+                    <option>2 Personen</option>
+                    <option>3 Personen</option>
+                    <option>4 Personen</option>
+                    <option>5 Personen</option>
+                    <option>6 Personen</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="zimmer">Zimmer</label>
+                <select id="zimmer" name="zimmer">
+                    <option>Mountain Comfort</option>
+                    <option>Mountain Retreat</option>
+                    <option>Mountain Delux</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button type="submit" class="button">Verfügbarkeit anfragen</button>
+
+    </form>
+
+    <p class="booking-note">
+        Hinweis: Diese Buchungsmaske ist zunächst eine Demo.
+        Für echte Buchungen braucht es noch ein Buchungssystem.
+    </p>
+
+</section>
+
+
+<!-- WELLNESS -->
+<section class="section" id="wellness">
+
+    <p class="small-title">ENTSPANNUNG PUR</p>
+    <h2>Wellness & Erholung</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <!-- BILD POOL -->
+             <img src="Bild (12).png" width="400">
+            <h3>Pool</h3>
+            <p>Entspanne im Wasser und geniesse deine Auszeit.</p>
+        </div>
+
+        <div class="card">
+            <!-- BILD SAUNA -->
+             <img src="Bild (11).png" width="400">
+            <h3>Sauna</h3>
+            <p>Wärme, Ruhe und Erholung für Körper und Geist.</p>
+        </div>
+
+        <div class="card">
+            <!-- BILD CHILLBEREICH -->
+            <img src="Rustikales Spa-Bad mit Holz und Stein.png" width="281">
+            <h3>Badezimmer</h3>
+            <p>Badezimmer in jeden Zimmer und im Saunabereich.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- RESTAURANT -->
+<section class="feature" id="restaurant">
+
+    <img src="Alpine-Lounge mit Bergblick.png" width="600" height="407.3"><!-- BILD RESTAURANT -->
+
+    <div class="feature-text">
+        <p class="small-title">GENUSS & KULINARIK</p>
+        <h2>Unser Restaurant</h2>
+        <p>
+            Freue dich auf kulinarische Highlights in einer
+            gemütlichen Atmosphäre. Natürliche Materialien,
+            warmes Licht und genussvolle Momente machen
+            jeden Besuch besonders.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- WEITERE BEREICHE -->
+<section class="section" id="hotel">
+
+    <p class="small-title">ALLES AN EINEM ORT</p>
+    <h2>Das bietet unser Hotel</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <!-- BILD SKI UND BIKE RAUM -->
+            <img src="Luxuriöser Ski- und Veloraum.png" width="350">
+            <h3>Ski & Bike Room</h3>
+            <p>Der perfekte Platz für deine Sportausrüstung.</p>
+        </div>
+
+        <div class="card">
+            <!-- BILD GYM -->
+            <img src="Luxuriöses Fitnessstudio mit Bergblick.png" width="350">
+            <h3>Fitnessraum</h3>
+            <p>Bleib aktiv und trainiere auch im Urlaub.</p>
+        </div>
+
+        <div class="card">
+            <!-- BILD REZEPTION -->
+            <img src="Nevis Mountain Palace – Alpine Lobby.png" width="350">
+            <h3>Rezeption</h3>
+            <p>Ein herzliches Willkommen von Anfang an.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- KONTAKT -->
+<section class="contact" id="kontakt">
+
+    <p class="small-title">WIR FREUEN UNS AUF DICH</p>
+    <h2>Deine Auszeit wartet.</h2>
+
+    <p>Nevis Mountain Palace</p>
+    <p>E-Mail: info@nevis-mountain-palace.ch</p>
+    <p>Telefon: +41 XX XXX XX XX</p>
+
+    <a href="#buchen" class="button">Jetzt buchen</a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <h3>NEVIS MOUNTAIN PALACE</h3>
+    <p>Natürlich. Modern. Einzigartig.</p>
+    <p>© 2026 Nevis Mountain Palace</p>
+</footer>
+
+</body>
+</html>
